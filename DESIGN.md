@@ -16,6 +16,12 @@
 - 页面切换应保留各自的选择、搜索、滚动位置和工作状态，不因离开页面而重置；必要的数据更新除外。
 - 允许因窄窗口适配、沉浸式任务等明确需求调整框架，但不应仅因功能页面不同而产生无意义的布局跳变。
 
+## 界面图标
+- 统一使用 Lucide 线性 SVG，版本固定，按需引入；资源位于 `src/icons/sprite.svg`，保留上游许可证。不要混用其他图标库、Emoji 或图标字体。
+- 相同操作使用相同图标，语义映射以 `src/icons/semantics.json` 为准。默认 24×24 viewBox、2 单位线宽、currentColor；视觉尺寸 12/16/20/24px，点击区域独立于图标大小。
+- 含义明确的通用操作可使用纯图标按钮，必须具有可访问名称及提示；核心操作、危险操作保留清楚文字，已有明确文字的导航和标签不强加装饰图标。
+- SVG 随应用离线打包。普通装饰图标使用 aria-hidden；在 WebView 或 file:// 下可将 sprite 内联，避免外部 use 的兼容性限制。
+
 ## 公共 CSS
 级联层依次为 tokens、base、controls、patterns、content。控件类名使用 ui- 前缀；按钮区分 primary、secondary、outline、danger 和无边框默认。导航使用 aria-pressed、aria-selected、aria-current。公共样式提供表单、搜索、选择器、复选框、开关、分段切换、标签、进度、状态、工具栏、侧栏、面板、菜单、弹窗、分隔拖柄、列表、表格和文档/代码排版。
 
