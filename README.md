@@ -2,7 +2,7 @@
 
 Routilet 生态的共享桌面界面样式。框架无关、构建时引入、离线可用。
 
-**当前为 0.1 视觉原型，尚未接入生产应用或发布 npm。**
+**0.1.0 共享资源基线；私有仓库，构建时快照分发，暂不发布 npm。**
 
 ## 预览
 
@@ -16,6 +16,10 @@ Routilet 生态的共享桌面界面样式。框架无关、构建时引入、�
 - `preview/preview.js`：示例交互；不是正式应用的业务代码或共享运行库。
 - `DESIGN.md`：当前设计约定。
 
-先审阅 Companion 示例，再迁移 Companion、Routilet、Observer。禁止让公共样式依赖具体产品的业务逻辑；暂不发布或引入前端框架。
+先迁移 Companion、验收实际应用，再推广 Routilet 和 Observer。禁止让公共样式依赖具体产品的业务逻辑；暂不发布或引入前端框架。
 
 参考 [Kami](https://kami.tw93.fun/index-zh.html) 与 [Mole](https://mole.fit/zh/) 的设计思路，独立实现，不复制其代码或品牌资源。
+
+## 资源快照
+
+运行 `npm run snapshot` 生成 `dist/snapshot/`，内含 CSS、Lucide SVG 与许可证、品牌图标、语义映射及 SHA-256 清单。消费端提交固定版本快照，构建时校验，无网络访问要求。更新只从本仓库导出，不手工修改消费端快照。
