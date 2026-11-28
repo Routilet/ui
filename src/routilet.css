@@ -1,4 +1,4 @@
-/* Routilet UI · v0.1 visual prototype. Framework-independent, offline. */
+/* Routilet UI · v0.1.0 shared desktop styles. Framework-independent, offline. */
 @layer tokens, base, controls, patterns, content;
 @layer tokens {
   :root {
@@ -24,6 +24,14 @@
   :root[data-accent="green"]{--ui-accent:#38684e;--ui-selected:#dfebe1;--ui-on-accent:#fff}
   @media(prefers-color-scheme:dark){:root[data-accent="green"]:not([data-theme="light"]){--ui-accent:#a5cdb1;--ui-selected:#354b3d;--ui-on-accent:#202e25}}
   :root[data-theme="dark"][data-accent="green"]{--ui-accent:#a5cdb1;--ui-selected:#354b3d;--ui-on-accent:#202e25}
+  :root[data-accent="purple"]{--ui-accent:#584785;--ui-selected:#ece8f3;--ui-on-accent:#fff}
+  @media(prefers-color-scheme:dark){:root[data-accent="purple"]:not([data-theme="light"]){--ui-accent:#c4b5e7;--ui-selected:#413750;--ui-on-accent:#272034}}
+  :root[data-theme="dark"][data-accent="purple"]{--ui-accent:#c4b5e7;--ui-selected:#413750;--ui-on-accent:#272034}
+  :root[data-accent="green"]:not([data-theme="dark"]){--ui-brand:#225344}
+  :root{--ui-brand:#28558b}
+  :root[data-accent="purple"]{--ui-brand:#584785}
+  .ui-brand-icon{display:inline-block;object-fit:contain;flex:none;vertical-align:middle}
+
 }
 @layer base {
   *,*::before,*::after{box-sizing:border-box} [hidden]{display:none!important}
