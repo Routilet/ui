@@ -27,7 +27,7 @@
   :root[data-accent="purple"]{--ui-accent:#584785;--ui-selected:#ece8f3;--ui-on-accent:#fff}
   @media(prefers-color-scheme:dark){:root[data-accent="purple"]:not([data-theme="light"]){--ui-accent:#c4b5e7;--ui-selected:#413750;--ui-on-accent:#272034}}
   :root[data-theme="dark"][data-accent="purple"]{--ui-accent:#c4b5e7;--ui-selected:#413750;--ui-on-accent:#272034}
-  :root[data-accent="green"]:not([data-theme="dark"]){--ui-brand:#225344}
+  :root[data-accent="green"]{--ui-brand:#225344}
   :root{--ui-brand:#28558b}
   :root[data-accent="purple"]{--ui-brand:#584785}
   .ui-brand-icon{display:inline-block;object-fit:contain;flex:none;vertical-align:middle}
