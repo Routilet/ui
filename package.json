@@ -7,7 +7,8 @@
   "exports": {
     "./style.css": "./src/routilet.css",
     "./icons.svg": "./src/icons/sprite.svg",
-    "./icon-semantics.json": "./src/icons/semantics.json"
+    "./icon-semantics.json": "./src/icons/semantics.json",
+    "./brand/*": "./src/brand/*"
   },
   "files": [
     "src",
@@ -15,7 +16,8 @@
   ],
   "scripts": {
     "preview:build": "node scripts/build-preview.mjs",
-    "check": "node scripts/sync-icons.mjs --check && node --check preview/preview.js && node scripts/build-preview.mjs",
-    "icons:sync": "node scripts/sync-icons.mjs"
+    "check": "node scripts/sync-icons.mjs --check && node --check preview/preview.js && node scripts/build-preview.mjs && node scripts/export-snapshot.mjs",
+    "icons:sync": "node scripts/sync-icons.mjs",
+    "snapshot": "node scripts/export-snapshot.mjs"
   }
 }
