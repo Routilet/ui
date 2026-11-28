@@ -1,6 +1,6 @@
 {
   "name": "@routilet/ui",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "private": true,
   "type": "module",
   "description": "Framework-independent desktop UI styles for Routilet",
@@ -8,7 +8,8 @@
     "./style.css": "./src/routilet.css",
     "./icons.svg": "./src/icons/sprite.svg",
     "./icon-semantics.json": "./src/icons/semantics.json",
-    "./brand/*": "./src/brand/*"
+    "./brand/*": "./src/brand/*",
+    "./controls.js": "./src/controls.js"
   },
   "files": [
     "src",
@@ -16,7 +17,7 @@
   ],
   "scripts": {
     "preview:build": "node scripts/build-preview.mjs",
-    "check": "node scripts/sync-icons.mjs --check && node --check preview/preview.js && node scripts/build-preview.mjs && node scripts/export-snapshot.mjs",
+    "check": "node scripts/sync-icons.mjs --check && node --check preview/preview.js && node scripts/build-preview.mjs && node scripts/export-snapshot.mjs && node --check src/controls.js",
     "icons:sync": "node scripts/sync-icons.mjs",
     "snapshot": "node scripts/export-snapshot.mjs"
   }
