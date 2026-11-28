@@ -5,7 +5,7 @@ const root=document.documentElement;
 $('theme').onchange=e=>{if(e.target.value==='system')delete root.dataset.theme;else root.dataset.theme=e.target.value};$('accent').onchange=e=>root.dataset.accent=e.target.value;
 function activate(selector,button,attr='aria-pressed'){$$(selector).forEach(b=>b.setAttribute(attr,String(b===button)))}
 $$('[data-view]').forEach(b=>b.onclick=()=>{activate('[data-view]',b);$('app-view').hidden=b.dataset.view!=='app';$('components-view').hidden=b.dataset.view!=='components'});
-$$('[data-page]').forEach(b=>b.onclick=()=>{activate('[data-page]',b);$('workbench').hidden=b.dataset.page!=='workbench';$('manual').hidden=b.dataset.page!=='manual';$('sidebar').hidden=b.dataset.page==='manual';document.querySelector('.demo-shell').classList.toggle('manual-open',b.dataset.page==='manual')});
+$$('[data-page]').forEach(b=>b.onclick=()=>{activate('[data-page]',b);$('workbench').hidden=b.dataset.page!=='workbench';$('manual').hidden=b.dataset.page!=='manual';$('workbench-nav').hidden=b.dataset.page==='manual';$('manual-nav').hidden=b.dataset.page!=='manual';$('top-context').textContent=b.dataset.page==='manual'?'函数参考':'工作区'});
 $$('[data-mode]').forEach(b=>b.onclick=()=>{activate('[data-mode]',b);$('file-nav').hidden=b.dataset.mode!=='files';$('oj-nav').hidden=b.dataset.mode!=='oj'});
 $$('[data-demo-segment]').forEach(b=>b.onclick=()=>activate('[data-demo-segment]',b));
 let problem=2,caseIndex=0;
