@@ -1,6 +1,6 @@
 'use strict';
 const $=id=>document.getElementById(id), $$=sel=>Array.from(document.querySelectorAll(sel));
-const icon=name=>`<svg class="ui-icon" aria-hidden="true"><use href="#${name}"/></svg>`;
+const icon=name=>`<svg class="ui-icon" aria-hidden="true"><use href="#routilet-icon-${name}"/></svg>`;
 const root=document.documentElement;
 $('theme').onchange=e=>{if(e.target.value==='system')delete root.dataset.theme;else root.dataset.theme=e.target.value};$('accent').onchange=e=>root.dataset.accent=e.target.value;
 function activate(selector,button,attr='aria-pressed'){$$(selector).forEach(b=>b.setAttribute(attr,String(b===button)))}
