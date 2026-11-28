@@ -5,7 +5,9 @@
   "type": "module",
   "description": "Framework-independent desktop UI styles for Routilet",
   "exports": {
-    "./style.css": "./src/routilet.css"
+    "./style.css": "./src/routilet.css",
+    "./icons.svg": "./src/icons/sprite.svg",
+    "./icon-semantics.json": "./src/icons/semantics.json"
   },
   "files": [
     "src",
@@ -13,6 +15,7 @@
   ],
   "scripts": {
     "preview:build": "node scripts/build-preview.mjs",
-    "check": "node --check preview/preview.js && node scripts/build-preview.mjs"
+    "check": "node scripts/sync-icons.mjs --check && node --check preview/preview.js && node scripts/build-preview.mjs",
+    "icons:sync": "node scripts/sync-icons.mjs"
   }
 }
